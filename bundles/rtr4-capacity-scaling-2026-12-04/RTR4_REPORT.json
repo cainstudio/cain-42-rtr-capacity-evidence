@@ -1,0 +1,293 @@
+{
+ "schema": "cain42.rtr4.report.v1",
+ "study": "RTR-4-CAPACITY-SCALING",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "generated_at": "2026-12-04T18:01:21Z",
+ "arms": {
+  "CAP256": {
+   "primary": 0.057292,
+   "depth3": 0.054688,
+   "transfer": 0.046875,
+   "heldout": 0.078125,
+   "items": 256.0,
+   "n": 12
+  },
+  "CAP512": {
+   "primary": 0.165365,
+   "depth3": 0.138021,
+   "transfer": 0.117188,
+   "heldout": 0.166667,
+   "items": 512.0,
+   "n": 12
+  },
+  "CAP1024": {
+   "primary": 0.363281,
+   "depth3": 0.359375,
+   "transfer": 0.276042,
+   "heldout": 0.387153,
+   "items": 1024.0,
+   "n": 12
+  },
+  "CAP2048": {
+   "primary": 0.938802,
+   "depth3": 0.984375,
+   "transfer": 0.854167,
+   "heldout": 0.932292,
+   "items": 1920.0,
+   "n": 12
+  },
+  "GROW": {
+   "primary": 0.938802,
+   "depth3": 0.984375,
+   "transfer": 0.854167,
+   "heldout": 0.932292,
+   "items": 1920.0,
+   "n": 12
+  }
+ },
+ "hypotheses": [
+  {
+   "id": "H01",
+   "name": "CAP512_BEATS_256",
+   "treatment": "CAP512",
+   "control": "CAP256",
+   "metric": "primary",
+   "direction": ">",
+   "gated": true,
+   "sesoi": 0.05,
+   "statement": "Doubling stored capacity from 256 to 512 raises sealed primary capability.",
+   "status": "CONFIRMED",
+   "stats": {
+    "n": 12,
+    "mean": 0.108073,
+    "sd": 0.062307,
+    "se": 0.017987,
+    "t": 6.00852975,
+    "p_one_sided": 4.409e-05,
+    "p_two_sided": 8.817e-05,
+    "ci95": [
+     0.068485,
+     0.147661
+    ],
+    "mde80": 0.050391,
+    "t_crit": 2.200985,
+    "p_holm": 8.818e-05
+   }
+  },
+  {
+   "id": "H02",
+   "name": "CAP1024_BEATS_512",
+   "treatment": "CAP1024",
+   "control": "CAP512",
+   "metric": "primary",
+   "direction": ">",
+   "gated": true,
+   "sesoi": 0.05,
+   "statement": "Doubling 512 to 1024 keeps paying.",
+   "status": "CONFIRMED",
+   "stats": {
+    "n": 12,
+    "mean": 0.197917,
+    "sd": 0.055477,
+    "se": 0.016015,
+    "t": 12.35842908,
+    "p_one_sided": 4e-08,
+    "p_two_sided": 9e-08,
+    "ci95": [
+     0.162669,
+     0.233165
+    ],
+    "mde80": 0.044867,
+    "t_crit": 2.200985,
+    "p_holm": 1.6e-07
+   }
+  },
+  {
+   "id": "H03",
+   "name": "CAP2048_BEATS_1024",
+   "treatment": "CAP2048",
+   "control": "CAP1024",
+   "metric": "primary",
+   "direction": ">",
+   "gated": true,
+   "sesoi": 0.05,
+   "statement": "Doubling 1024 to 2048 keeps paying.",
+   "status": "CONFIRMED",
+   "stats": {
+    "n": 12,
+    "mean": 0.575521,
+    "sd": 0.094418,
+    "se": 0.027256,
+    "t": 21.11519482,
+    "p_one_sided": 0.0,
+    "p_two_sided": 0.0,
+    "ci95": [
+     0.51553,
+     0.635511
+    ],
+    "mde80": 0.076361,
+    "t_crit": 2.200985,
+    "p_holm": 0.0
+   }
+  },
+  {
+   "id": "H04",
+   "name": "GROW_BEATS_2048",
+   "treatment": "GROW",
+   "control": "CAP2048",
+   "metric": "primary",
+   "direction": ">",
+   "gated": true,
+   "sesoi": 0.05,
+   "statement": "The unbounded pool beats the largest fixed cap (no saturation).",
+   "status": "INFORMATIVE_NULL",
+   "stats": {
+    "n": 12,
+    "mean": 0.0,
+    "sd": 0.0,
+    "se": 0.0,
+    "t": 0.0,
+    "p_one_sided": 0.5,
+    "p_two_sided": 1.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mde80": 0.0,
+    "t_crit": 2.200985,
+    "p_holm": 0.5
+   }
+  },
+  {
+   "id": "H05",
+   "name": "CAP1024_BEATS_256",
+   "treatment": "CAP1024",
+   "control": "CAP256",
+   "metric": "primary",
+   "direction": ">",
+   "gated": true,
+   "sesoi": 0.05,
+   "statement": "The 4x capacity step is materially positive.",
+   "status": "CONFIRMED",
+   "stats": {
+    "n": 12,
+    "mean": 0.30599,
+    "sd": 0.065773,
+    "se": 0.018987,
+    "t": 16.11569702,
+    "p_one_sided": 0.0,
+    "p_two_sided": 1e-08,
+    "ci95": [
+     0.264199,
+     0.34778
+    ],
+    "mde80": 0.053194,
+    "t_crit": 2.200985,
+    "p_holm": 0.0
+   }
+  },
+  {
+   "id": "H06",
+   "name": "DEPTH3_1024_BEATS_256",
+   "treatment": "CAP1024",
+   "control": "CAP256",
+   "metric": "depth3",
+   "direction": ">",
+   "gated": true,
+   "sesoi": 0.05,
+   "statement": "Deeper composition benefits from more stored behaviours.",
+   "status": "CONFIRMED",
+   "stats": {
+    "n": 12,
+    "mean": 0.304688,
+    "sd": 0.091473,
+    "se": 0.026406,
+    "t": 11.53854111,
+    "p_one_sided": 9e-08,
+    "p_two_sided": 1.7e-07,
+    "ci95": [
+     0.246568,
+     0.362807
+    ],
+    "mde80": 0.073979,
+    "t_crit": 2.200985,
+    "p_holm": 2.7e-07
+   }
+  },
+  {
+   "id": "H07",
+   "name": "TRANSFER_1024_BEATS_256",
+   "treatment": "CAP1024",
+   "control": "CAP256",
+   "metric": "transfer",
+   "direction": ">",
+   "gated": true,
+   "sesoi": 0.05,
+   "statement": "The unseen family benefits from more stored behaviours.",
+   "status": "CONFIRMED",
+   "stats": {
+    "n": 12,
+    "mean": 0.229167,
+    "sd": 0.061546,
+    "se": 0.017767,
+    "t": 12.89864334,
+    "p_one_sided": 3e-08,
+    "p_two_sided": 6e-08,
+    "ci95": [
+     0.190062,
+     0.268271
+    ],
+    "mde80": 0.049775,
+    "t_crit": 2.200985,
+    "p_holm": 1.5e-07
+   }
+  },
+  {
+   "id": "H08",
+   "name": "SATURATION_1024_VS_2048",
+   "treatment": "CAP2048",
+   "control": "CAP1024",
+   "metric": "primary",
+   "direction": "<=",
+   "gated": true,
+   "sesoi": 0.05,
+   "statement": "If the pool is about 1,000, capacity 2048 and 1024 are the same set: no material difference.",
+   "status": "FAIL",
+   "stats": {
+    "n": 12,
+    "mean": 0.575521,
+    "sd": 0.094418,
+    "se": 0.027256,
+    "t": 21.11519482,
+    "p_one_sided": 0.0,
+    "p_two_sided": 0.0,
+    "ci95": [
+     0.51553,
+     0.635511
+    ],
+    "mde80": 0.076361,
+    "t_crit": 2.200985
+   }
+  }
+ ],
+ "verdict": "CAPACITY_SCALING_SUPPORTED",
+ "pool_size": {
+  "mean": 1920.0,
+  "min": 1920,
+  "max": 1920
+ },
+ "planned_n": 12,
+ "sesoi": 0.05,
+ "wall_seconds": 2.8,
+ "generation_experiments": 240,
+ "model_calls": 0,
+ "api_usd": 0.0,
+ "headline": "RTR-4: 256 0.057 \u00b7 512 0.165 \u00b7 1024 0.363 \u00b7 2048 0.939 \u00b7 GROW 0.939; pool ~1920.",
+ "limits": [
+  "Constructed permutation substrate; not a customer workload.",
+  "Deterministic mechanisms, not LLM agents; 0 model calls.",
+  "One host; two committed salts; 48 paired worlds; no external reviewer.",
+  "Capacity counted in library items; storage/latency not priced.",
+  "Level E is not established."
+ ]
+}

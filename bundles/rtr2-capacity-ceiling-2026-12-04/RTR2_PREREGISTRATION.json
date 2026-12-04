@@ -1,0 +1,153 @@
+{
+ "schema": "cain42.rtr2.preregistration.v1",
+ "study": "RTR-2-CAPACITY-CEILING",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "entity": "FIRME AI CORPORATION",
+ "question": "RTR-1 found retention binding at 6 generations. RTR-2 asks where the capacity curve stops paying at 10 generations: 64 vs 256 vs unconstrained, recency vs principled.",
+ "salts": [
+  "rtr2-capacity-salt-alpha-2026-12-04",
+  "rtr2-capacity-salt-beta-2026-12-04"
+ ],
+ "salt_commitment": "9ab5e0d198c2a5876f3cbad63c03da2abff3110201da62f0cb5a7c089f38f071",
+ "pilot_salts": [
+  "rtr2-pilot-a",
+  "rtr2-pilot-b"
+ ],
+ "worlds_per_salt": 48,
+ "planned_n": 96,
+ "generations": 10,
+ "arms": [
+  "FROZEN",
+  "REC64",
+  "REC256",
+  "GROW",
+  "UTILITY64",
+  "UTILITY256"
+ ],
+ "sesoi": 0.05,
+ "alpha": 0.05,
+ "hypotheses": [
+  {
+   "id": "H01",
+   "name": "CAPACITY_256_BEATS_64",
+   "treatment": "REC256",
+   "control": "REC64",
+   "metric": "primary",
+   "direction": ">",
+   "gated": true,
+   "sesoi": 0.05,
+   "statement": "A 256-item recency library beats 64 at generation 10.",
+   "test": "paired"
+  },
+  {
+   "id": "H02",
+   "name": "CAPACITY_1024_NOT_BELOW_256",
+   "treatment": "GROW",
+   "control": "REC256",
+   "metric": "primary",
+   "direction": ">",
+   "gated": true,
+   "sesoi": 0.05,
+   "statement": "An unconstrained 1024-item library is not below a 256-item recency library at generation 10.",
+   "test": "paired"
+  },
+  {
+   "id": "H03",
+   "name": "PRINCIPLED_256_BEATS_RECENCY_256",
+   "treatment": "UTILITY256",
+   "control": "REC256",
+   "metric": "primary",
+   "direction": ">",
+   "gated": true,
+   "sesoi": 0.05,
+   "statement": "Coverage-aware retention at 256 beats recency at 256.",
+   "test": "paired"
+  },
+  {
+   "id": "H04",
+   "name": "PRINCIPLED_256_BEATS_64",
+   "treatment": "UTILITY256",
+   "control": "REC64",
+   "metric": "primary",
+   "direction": ">",
+   "gated": true,
+   "sesoi": 0.05,
+   "statement": "Coverage-aware 256 beats recency 64.",
+   "test": "paired"
+  },
+  {
+   "id": "H05",
+   "name": "LATE_COMPOUNDING_256",
+   "treatment": "REC256",
+   "control": "FROZEN",
+   "metric": "gen10_minus_gen6",
+   "direction": ">",
+   "gated": true,
+   "sesoi": 0.05,
+   "statement": "The 256-item library keeps improving between generations 6 and 10 relative to a no-memory loop.",
+   "test": "paired"
+  },
+  {
+   "id": "H06",
+   "name": "UNCONSTRAINED_LATE_COMPOUNDING",
+   "treatment": "GROW",
+   "control": "FROZEN",
+   "metric": "gen10_minus_gen6",
+   "direction": ">",
+   "gated": true,
+   "sesoi": 0.05,
+   "statement": "The unconstrained library keeps improving between generations 6 and 10 relative to a no-memory loop.",
+   "test": "paired"
+  },
+  {
+   "id": "H07",
+   "name": "CAPACITY_CURVE_MONOTONE",
+   "treatment": "REC256",
+   "control": "REC64",
+   "metric": "cumulative_primary",
+   "direction": ">",
+   "gated": true,
+   "sesoi": 0.05,
+   "statement": "The capacity curve is positive on cumulative primary as well as the final point.",
+   "test": "paired"
+  },
+  {
+   "id": "H08",
+   "name": "TRANSFER_NO_HARM_256",
+   "treatment": "REC256",
+   "control": "REC64",
+   "metric": "transfer",
+   "direction": ">",
+   "gated": true,
+   "sesoi": 0.05,
+   "statement": "The larger library does not lose the unseen transfer families.",
+   "test": "paired"
+  },
+  {
+   "id": "H09",
+   "name": "DECISION_GRADE",
+   "treatment": null,
+   "control": null,
+   "metric": "mde80",
+   "direction": "special",
+   "gated": true,
+   "sesoi": 0.05,
+   "statement": "The H01 primary contrast has MDE80 at or below SESOI 0.05.",
+   "test": "special"
+  },
+  {
+   "id": "H10",
+   "name": "SALTS_AGREE",
+   "treatment": null,
+   "control": null,
+   "metric": "primary",
+   "direction": "special",
+   "gated": true,
+   "sesoi": 0.05,
+   "statement": "Both committed salts agree on the H01 capacity direction.",
+   "test": "special"
+  }
+ ],
+ "pilot_disclosure": "Design chosen on two spent pilot salts; the sealed campaign uses fresh salts. The pilot is provenance, not a result.",
+ "stop_rule": "Publish the result, including a negative or an underpowered outcome."
+}

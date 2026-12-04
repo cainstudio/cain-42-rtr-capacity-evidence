@@ -1,0 +1,242 @@
+[
+ {
+  "id": "H01",
+  "name": "CAPACITY_REPLICATES",
+  "treatment": "GROW",
+  "control": "REC64",
+  "metric": "primary",
+  "direction": ">",
+  "sesoi": 0.05,
+  "gated": true,
+  "statement": "RTR-1's capacity result replicates on fresh salts.",
+  "test": "paired",
+  "margin": null,
+  "status": "CONFIRMED",
+  "stats": {
+   "n": 192,
+   "mean": 0.390137,
+   "sd": 0.116751,
+   "se": 0.008426,
+   "t": 46.302863387949515,
+   "p_one_sided": 4.4283474975542195e-106,
+   "p_two_sided": 0.0,
+   "ci95": [
+    0.373517,
+    0.406756
+   ],
+   "mde80": 0.023605,
+   "t_crit": 1.972462,
+   "p_holm": 3.5426779980433756e-105
+  }
+ },
+ {
+  "id": "H02",
+  "name": "PARTITION_BEATS_RECENCY",
+  "treatment": "PART64",
+  "control": "REC64",
+  "metric": "primary",
+  "direction": ">",
+  "sesoi": 0.05,
+  "gated": true,
+  "statement": "A regime-partitioned 64-item store beats recency eviction at the same cap.",
+  "test": "paired",
+  "margin": null,
+  "status": "INCONCLUSIVE",
+  "stats": {
+   "n": 192,
+   "mean": -0.117757,
+   "sd": 0.092968,
+   "se": 0.006709,
+   "t": -17.551135244850165,
+   "p_one_sided": 1.0,
+   "p_two_sided": 1.0,
+   "ci95": [
+    -0.130991,
+    -0.104523
+   ],
+   "mde80": 0.018797,
+   "t_crit": 1.972462,
+   "p_holm": 1.0
+  }
+ },
+ {
+  "id": "H03",
+  "name": "PARTITION_BEATS_UTILITY",
+  "treatment": "PART64",
+  "control": "UTILITY64",
+  "metric": "primary",
+  "direction": ">",
+  "sesoi": 0.05,
+  "gated": true,
+  "statement": "Reserving a quota per regime beats global greedy coverage at the same cap.",
+  "test": "paired",
+  "margin": null,
+  "status": "INCONCLUSIVE",
+  "stats": {
+   "n": 192,
+   "mean": -0.196452,
+   "sd": 0.099946,
+   "se": 0.007213,
+   "t": -27.235755245520348,
+   "p_one_sided": 1.0,
+   "p_two_sided": 1.0,
+   "ci95": [
+    -0.210679,
+    -0.182224
+   ],
+   "mde80": 0.020208,
+   "t_crit": 1.972462,
+   "p_holm": 1.0
+  }
+ },
+ {
+  "id": "H04",
+  "name": "PARTITION_RECOVERS_GROW",
+  "treatment": "PART64",
+  "control": "GROW",
+  "metric": "primary",
+  "direction": ">",
+  "sesoi": -0.05,
+  "gated": true,
+  "statement": "Regime partitioning at 64 is non-inferior to the unbounded library within 0.05.",
+  "test": "noninferior",
+  "margin": 0.05,
+  "status": "INCONCLUSIVE",
+  "stats": {
+   "n": 192,
+   "mean": -0.507894,
+   "sd": 0.108901,
+   "se": 0.007859,
+   "t": -64.62390384915905,
+   "p_one_sided": 1.0,
+   "p_two_sided": 1.0,
+   "ci95": [
+    -0.523396,
+    -0.492392
+   ],
+   "mde80": 0.022018,
+   "t_crit": 1.972462,
+   "p_holm": 1.0
+  }
+ },
+ {
+  "id": "H05",
+  "name": "PARTITION_CAPACITY_CURVE",
+  "treatment": "PART128",
+  "control": "PART64",
+  "metric": "primary",
+  "direction": ">",
+  "sesoi": 0.05,
+  "gated": true,
+  "statement": "Partitioning improves when the bound is 128.",
+  "test": "paired",
+  "margin": null,
+  "status": "CONFIRMED",
+  "stats": {
+   "n": 192,
+   "mean": 0.127116,
+   "sd": 0.075491,
+   "se": 0.005448,
+   "t": 23.332094567048824,
+   "p_one_sided": 4.081098542342469e-58,
+   "p_two_sided": 0.0,
+   "ci95": [
+    0.11637,
+    0.137862
+   ],
+   "mde80": 0.015263,
+   "t_crit": 1.972462,
+   "p_holm": 2.8567689796397283e-57
+  }
+ },
+ {
+  "id": "H06",
+  "name": "PARTITION_MIX_BEATS_RECENCY",
+  "treatment": "PARTMIX64",
+  "control": "REC64",
+  "metric": "primary",
+  "direction": ">",
+  "sesoi": 0.05,
+  "gated": true,
+  "statement": "A half-quota per regime plus global utility beats recency.",
+  "test": "paired",
+  "margin": null,
+  "status": "INFORMATIVE_NULL",
+  "stats": {
+   "n": 192,
+   "mean": -0.009196,
+   "sd": 0.106085,
+   "se": 0.007656,
+   "t": -1.2011363004568703,
+   "p_one_sided": 0.8844071513366547,
+   "p_two_sided": 1.0,
+   "ci95": [
+    -0.024297,
+    0.005905
+   ],
+   "mde80": 0.021449,
+   "t_crit": 1.972462,
+   "p_holm": 1.0
+  }
+ },
+ {
+  "id": "H07",
+  "name": "PARTITION_BEATS_RANDOM",
+  "treatment": "PART64",
+  "control": "RANDOM64",
+  "metric": "primary",
+  "direction": ">",
+  "sesoi": 0.05,
+  "gated": true,
+  "statement": "Principled partitioning beats a random 64-item sample.",
+  "test": "paired",
+  "margin": null,
+  "status": "INCONCLUSIVE",
+  "stats": {
+   "n": 192,
+   "mean": -0.1368,
+   "sd": 0.093254,
+   "se": 0.00673,
+   "t": -20.32674104165741,
+   "p_one_sided": 1.0,
+   "p_two_sided": 1.0,
+   "ci95": [
+    -0.150075,
+    -0.123525
+   ],
+   "mde80": 0.018855,
+   "t_crit": 1.972462,
+   "p_holm": 1.0
+  }
+ },
+ {
+  "id": "H08",
+  "name": "PARTITION_COMPOUNDS",
+  "treatment": "PART64",
+  "control": "REC64",
+  "metric": "cumulative_primary",
+  "direction": ">",
+  "sesoi": 0.05,
+  "gated": true,
+  "statement": "Partitioning compounds where eviction does not.",
+  "test": "paired",
+  "margin": null,
+  "status": "INCONCLUSIVE",
+  "stats": {
+   "n": 192,
+   "mean": -0.055745,
+   "sd": 0.106846,
+   "se": 0.007711,
+   "t": -7.229423783249635,
+   "p_one_sided": 0.999999999994324,
+   "p_two_sided": 1.0,
+   "ci95": [
+    -0.070955,
+    -0.040536
+   ],
+   "mde80": 0.021603,
+   "t_crit": 1.972462,
+   "p_holm": 1.0
+  }
+ }
+]

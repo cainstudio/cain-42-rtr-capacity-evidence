@@ -1,0 +1,22 @@
+{
+ "schema": "cain42.rtr2.freeze.v1",
+ "study": "RTR-2-CAPACITY-CEILING",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "frozen_at": "2026-12-04T15:06:51Z",
+ "prereg_sha256": "b0a52f6b1cbde04aebfc9b447cb1f8114fe6b4309a5929d96a65eedcbf8955eb",
+ "salt_commitment": "9ab5e0d198c2a5876f3cbad63c03da2abff3110201da62f0cb5a7c089f38f071",
+ "salts": [
+  "rtr2-capacity-salt-alpha-2026-12-04",
+  "rtr2-capacity-salt-beta-2026-12-04"
+ ],
+ "planned_n": 96,
+ "generations": 10,
+ "engine_sha256": {
+  "__init__.py": "22a345d776e481941943d684e12bd325008f5e4b205da14513eee29385adb96c",
+  "engine.py": "a34b5f3f605d8a59685b2b1ee88d111c85a34abbed0589ac3a137ed900560e73",
+  "prereg.py": "b4c5a7620868a27473eb35bd2c6f256488b996ceb4a9b53019c4912703e3d9f0",
+  "verify_rtr2_offline.py": "0828cda4e6bb5db13e07e57000c1ba4e612041e0fb2162eb646033e97001350f"
+ },
+ "trinity_pre": true,
+ "note": "Frozen before the sealed run; no threshold, arm, salt or hypothesis changes after this point."
+}

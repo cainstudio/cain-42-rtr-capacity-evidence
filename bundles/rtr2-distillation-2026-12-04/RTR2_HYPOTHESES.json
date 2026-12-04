@@ -1,0 +1,272 @@
+[
+ {
+  "id": "H01",
+  "name": "CAPACITY_REPLICATES",
+  "treatment": "GROW",
+  "control": "REC64",
+  "metric": "primary",
+  "direction": ">",
+  "sesoi": 0.05,
+  "gated": true,
+  "statement": "RTR-1's capacity result replicates on fresh salts: no eviction beats recency at 64.",
+  "test": "paired",
+  "margin": null,
+  "status": "CONFIRMED",
+  "stats": {
+   "n": 192,
+   "mean": 0.382161,
+   "sd": 0.129054,
+   "se": 0.009314,
+   "t": 41.03245527430022,
+   "p_one_sided": 5.720551116383657e-97,
+   "p_two_sided": 0.0,
+   "ci95": [
+    0.363791,
+    0.400532
+   ],
+   "mde80": 0.026093,
+   "t_crit": 1.972462,
+   "p_holm": 5.148496004745291e-96
+  }
+ },
+ {
+  "id": "H02",
+  "name": "DISTILLATION_BUYS_CAPABILITY",
+  "treatment": "DISTILL64",
+  "control": "REC64",
+  "metric": "primary",
+  "direction": ">",
+  "sesoi": 0.05,
+  "gated": true,
+  "statement": "Composing items to fit 64 recovers capability that recency eviction loses.",
+  "test": "paired",
+  "margin": null,
+  "status": "INFORMATIVE_NULL",
+  "stats": {
+   "n": 192,
+   "mean": -0.008219,
+   "sd": 0.036176,
+   "se": 0.002611,
+   "t": -3.148220033453969,
+   "p_one_sided": 0.9990467989456686,
+   "p_two_sided": 1.0,
+   "ci95": [
+    -0.013369,
+    -0.00307
+   ],
+   "mde80": 0.007314,
+   "t_crit": 1.972462,
+   "p_holm": 1.0
+  }
+ },
+ {
+  "id": "H03",
+  "name": "DISTILLATION_CAPACITY_CURVE",
+  "treatment": "DISTILL128",
+  "control": "DISTILL64",
+  "metric": "primary",
+  "direction": ">",
+  "sesoi": 0.05,
+  "gated": true,
+  "statement": "Distillation improves when the bound is 128 instead of 64.",
+  "test": "paired",
+  "margin": null,
+  "status": "CONFIRMED",
+  "stats": {
+   "n": 192,
+   "mean": 0.10319,
+   "sd": 0.115629,
+   "se": 0.008345,
+   "t": 12.365771311562446,
+   "p_one_sided": 1.74177004292689e-26,
+   "p_two_sided": 0.0,
+   "ci95": [
+    0.08673,
+    0.11965
+   ],
+   "mde80": 0.023379,
+   "t_crit": 1.972462,
+   "p_holm": 1.2192390300488229e-25
+  }
+ },
+ {
+  "id": "H04",
+  "name": "DISTILL64_RECOVERS_GROW",
+  "treatment": "DISTILL64",
+  "control": "GROW",
+  "metric": "primary",
+  "direction": ">",
+  "sesoi": -0.05,
+  "gated": true,
+  "statement": "Distillation at 64 is non-inferior to the unbounded library within a 0.05 margin.",
+  "test": "noninferior",
+  "margin": 0.05,
+  "status": "INCONCLUSIVE",
+  "stats": {
+   "n": 192,
+   "mean": -0.390381,
+   "sd": 0.128355,
+   "se": 0.009263,
+   "t": -42.14314725271129,
+   "p_one_sided": 1.0,
+   "p_two_sided": 1.0,
+   "ci95": [
+    -0.408652,
+    -0.37211
+   ],
+   "mde80": 0.025952,
+   "t_crit": 1.972462,
+   "p_holm": 1.0
+  }
+ },
+ {
+  "id": "H05",
+  "name": "DISTILL128_RECOVERS_GROW",
+  "treatment": "DISTILL128",
+  "control": "GROW",
+  "metric": "primary",
+  "direction": ">",
+  "sesoi": -0.05,
+  "gated": true,
+  "statement": "Distillation at 128 is non-inferior to the unbounded library within a 0.05 margin.",
+  "test": "noninferior",
+  "margin": 0.05,
+  "status": "INCONCLUSIVE",
+  "stats": {
+   "n": 192,
+   "mean": -0.287191,
+   "sd": 0.100636,
+   "se": 0.007263,
+   "t": -39.542688239254105,
+   "p_one_sided": 1.0,
+   "p_two_sided": 1.0,
+   "ci95": [
+    -0.301516,
+    -0.272865
+   ],
+   "mde80": 0.020347,
+   "t_crit": 1.972462,
+   "p_holm": 1.0
+  }
+ },
+ {
+  "id": "H06",
+  "name": "DISTILLATION_BEATS_RANDOM",
+  "treatment": "DISTILL64",
+  "control": "RANDOM64",
+  "metric": "primary",
+  "direction": ">",
+  "sesoi": 0.05,
+  "gated": true,
+  "statement": "Principled compression beats a random 64-item sample.",
+  "test": "paired",
+  "margin": null,
+  "status": "INFORMATIVE_NULL",
+  "stats": {
+   "n": 192,
+   "mean": -0.016357,
+   "sd": 0.110616,
+   "se": 0.007983,
+   "t": -2.0490269331606807,
+   "p_one_sided": 0.9790865320465515,
+   "p_two_sided": 1.0,
+   "ci95": [
+    -0.032104,
+    -0.000611
+   ],
+   "mde80": 0.022365,
+   "t_crit": 1.972462,
+   "p_holm": 1.0
+  }
+ },
+ {
+  "id": "H07",
+  "name": "DISTILLATION_BEATS_FROZEN",
+  "treatment": "DISTILL64",
+  "control": "FROZEN",
+  "metric": "primary",
+  "direction": ">",
+  "sesoi": 0.05,
+  "gated": true,
+  "statement": "Compressed learning beats no learning.",
+  "test": "paired",
+  "margin": null,
+  "status": "CONFIRMED",
+  "stats": {
+   "n": 192,
+   "mean": 0.190511,
+   "sd": 0.093913,
+   "se": 0.006778,
+   "t": 28.109106137708423,
+   "p_one_sided": 4.3195871517590064e-70,
+   "p_two_sided": 0.0,
+   "ci95": [
+    0.177143,
+    0.20388
+   ],
+   "mde80": 0.018988,
+   "t_crit": 1.972462,
+   "p_holm": 3.455669721407205e-69
+  }
+ },
+ {
+  "id": "H08",
+  "name": "DISTILLATION_COMPOUNDS",
+  "treatment": "DISTILL64",
+  "control": "REC64",
+  "metric": "cumulative_primary",
+  "direction": ">",
+  "sesoi": 0.05,
+  "gated": true,
+  "statement": "Compression compounds (gen6 - gen1) where eviction does not.",
+  "test": "paired",
+  "margin": null,
+  "status": "INFORMATIVE_NULL",
+  "stats": {
+   "n": 192,
+   "mean": -0.008219,
+   "sd": 0.036176,
+   "se": 0.002611,
+   "t": -3.148220033453969,
+   "p_one_sided": 0.9990467989456686,
+   "p_two_sided": 1.0,
+   "ci95": [
+    -0.013369,
+    -0.00307
+   ],
+   "mde80": 0.007314,
+   "t_crit": 1.972462,
+   "p_holm": 1.0
+  }
+ },
+ {
+  "id": "H09",
+  "name": "DISTILLATION_BEATS_UTILITY",
+  "treatment": "DISTILL128",
+  "control": "UTILITY64",
+  "metric": "primary",
+  "direction": ">",
+  "sesoi": 0.05,
+  "gated": true,
+  "statement": "A larger compressed store beats the best 64-item selection policy.",
+  "test": "paired",
+  "margin": null,
+  "status": "INFORMATIVE_NULL",
+  "stats": {
+   "n": 192,
+   "mean": 0.017171,
+   "sd": 0.127577,
+   "se": 0.009207,
+   "t": 1.8650097738205604,
+   "p_one_sided": 0.03185693199570536,
+   "p_two_sided": 0.063713863991,
+   "ci95": [
+    -0.000989,
+    0.035332
+   ],
+   "mde80": 0.025794,
+   "t_crit": 1.972462,
+   "p_holm": 0.1911415919742322
+  }
+ }
+]

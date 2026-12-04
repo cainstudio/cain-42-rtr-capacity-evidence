@@ -1,0 +1,10 @@
+{
+ "schema": "cain42.signature.v1",
+ "algorithm": "ed25519",
+ "bundle_name": "rtr2-capacity-ceiling-2026-12-04",
+ "merkle_root": "d09ea8bdb33c1e66e7fef890deb596f6b3740d8940bb99b326155147b11e8c5e",
+ "manifest_sha256": "b7c56c0a897a639e17db2b658cfe448b4d08d1f0cbbda41463890cc7aa9bf2c5",
+ "public_key": "c19885b6214472db04ee4e7cdd9d94e34056294564c7dd9a1c5a6aaa04241744",
+ "signature": "b8af3682eb958d5dfff545fd5d3b0517e561c12ef07a2df43061a13c35754da48a9eddfcb2a22324204adaa7347b5cb17032935215422fbd80ef77c4a3d38203",
+ "signed_at": "2026-12-04T15:06:54Z"
+}

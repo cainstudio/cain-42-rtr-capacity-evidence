@@ -1,0 +1,122 @@
+{
+ "schema": "cain42.rtr4.preregistration.v1",
+ "study": "RTR-4-CAPACITY-SCALING",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "question": "How far does stored capability keep paying when capacity grows 256 -> 2048?",
+ "salts": [
+  "rtr4-capacity-salt-alpha-2026-12-04",
+  "rtr4-capacity-salt-beta-2026-12-04"
+ ],
+ "salt_commitment": "b1e81ece366c6ed6a2ef37df07ed8dff31c955987b374ddbd9525b922546ce87",
+ "worlds_per_salt": 6,
+ "planned_n": 12,
+ "pool_generations": 20,
+ "caps": [
+  256,
+  512,
+  1024,
+  2048
+ ],
+ "arms": [
+  "CAP256",
+  "CAP512",
+  "CAP1024",
+  "CAP2048",
+  "GROW"
+ ],
+ "sesoi": 0.05,
+ "alpha": 0.05,
+ "hypotheses": [
+  {
+   "id": "H01",
+   "name": "CAP512_BEATS_256",
+   "treatment": "CAP512",
+   "control": "CAP256",
+   "metric": "primary",
+   "direction": ">",
+   "gated": true,
+   "sesoi": 0.05,
+   "statement": "Doubling stored capacity from 256 to 512 raises sealed primary capability."
+  },
+  {
+   "id": "H02",
+   "name": "CAP1024_BEATS_512",
+   "treatment": "CAP1024",
+   "control": "CAP512",
+   "metric": "primary",
+   "direction": ">",
+   "gated": true,
+   "sesoi": 0.05,
+   "statement": "Doubling 512 to 1024 keeps paying."
+  },
+  {
+   "id": "H03",
+   "name": "CAP2048_BEATS_1024",
+   "treatment": "CAP2048",
+   "control": "CAP1024",
+   "metric": "primary",
+   "direction": ">",
+   "gated": true,
+   "sesoi": 0.05,
+   "statement": "Doubling 1024 to 2048 keeps paying."
+  },
+  {
+   "id": "H04",
+   "name": "GROW_BEATS_2048",
+   "treatment": "GROW",
+   "control": "CAP2048",
+   "metric": "primary",
+   "direction": ">",
+   "gated": true,
+   "sesoi": 0.05,
+   "statement": "The unbounded pool beats the largest fixed cap (no saturation)."
+  },
+  {
+   "id": "H05",
+   "name": "CAP1024_BEATS_256",
+   "treatment": "CAP1024",
+   "control": "CAP256",
+   "metric": "primary",
+   "direction": ">",
+   "gated": true,
+   "sesoi": 0.05,
+   "statement": "The 4x capacity step is materially positive."
+  },
+  {
+   "id": "H06",
+   "name": "DEPTH3_1024_BEATS_256",
+   "treatment": "CAP1024",
+   "control": "CAP256",
+   "metric": "depth3",
+   "direction": ">",
+   "gated": true,
+   "sesoi": 0.05,
+   "statement": "Deeper composition benefits from more stored behaviours."
+  },
+  {
+   "id": "H07",
+   "name": "TRANSFER_1024_BEATS_256",
+   "treatment": "CAP1024",
+   "control": "CAP256",
+   "metric": "transfer",
+   "direction": ">",
+   "gated": true,
+   "sesoi": 0.05,
+   "statement": "The unseen family benefits from more stored behaviours."
+  },
+  {
+   "id": "H08",
+   "name": "SATURATION_1024_VS_2048",
+   "treatment": "CAP2048",
+   "control": "CAP1024",
+   "metric": "primary",
+   "direction": "<=",
+   "gated": true,
+   "sesoi": 0.05,
+   "statement": "If the pool is about 1,000, capacity 2048 and 1024 are the same set: no material difference."
+  }
+ ],
+ "policy": "recency retention at each cap; same pool per world; only capacity differs",
+ "note": "The pool is grown to about 1,000 behaviours so 256/512/1024 bind; 2048 and GROW test saturation.",
+ "prereg_sha256": "c18d42efaae71cb42dd359e2c36db910e9645e0dcb42ed3467fa7b0cb39df8bf"
+}

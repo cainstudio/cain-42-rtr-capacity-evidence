@@ -1,0 +1,453 @@
+{
+ "schema": "cain42.rtr3.report.v1",
+ "study": "RTR-3-PARTITIONING",
+ "entity": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "generated_at": "2026-12-04T15:58:18Z",
+ "arms": {
+  "FROZEN": {
+   "primary": 0.0,
+   "depth3": 0.0,
+   "transfer": 0.0,
+   "cumulative_primary": 0.0,
+   "regressions": 0.0,
+   "cost": 0.0,
+   "items": 0.0,
+   "rejected_writes": 0.0,
+   "chain_ok_all": true,
+   "n": 192,
+   "curve_primary": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "GROW": {
+   "primary": 0.584391,
+   "depth3": 0.612467,
+   "transfer": 0.484701,
+   "cumulative_primary": 0.454753,
+   "regressions": 0.0,
+   "cost": 144.0,
+   "items": 144.0,
+   "rejected_writes": 0.0,
+   "chain_ok_all": true,
+   "n": 192,
+   "curve_primary": [
+    0.129639,
+    0.228597,
+    0.33374,
+    0.421143,
+    0.515218,
+    0.584391
+   ]
+  },
+  "REC64": {
+   "primary": 0.194255,
+   "depth3": 0.14681,
+   "transfer": 0.173665,
+   "cumulative_primary": 0.064616,
+   "regressions": 1.994792,
+   "cost": 144.0,
+   "items": 64.0,
+   "rejected_writes": 0.0,
+   "chain_ok_all": true,
+   "n": 192,
+   "curve_primary": [
+    0.129639,
+    0.228597,
+    0.199463,
+    0.136393,
+    0.187663,
+    0.194255
+   ]
+  },
+  "UTILITY64": {
+   "primary": 0.272949,
+   "depth3": 0.263021,
+   "transfer": 0.239095,
+   "cumulative_primary": 0.143311,
+   "regressions": 1.588542,
+   "cost": 144.0,
+   "items": 64.0,
+   "rejected_writes": 0.0,
+   "chain_ok_all": true,
+   "n": 192,
+   "curve_primary": [
+    0.129639,
+    0.228597,
+    0.28654,
+    0.274984,
+    0.294596,
+    0.272949
+   ]
+  },
+  "PART64": {
+   "primary": 0.076497,
+   "depth3": 0.04834,
+   "transfer": 0.076823,
+   "cumulative_primary": 0.00887,
+   "regressions": 1.135417,
+   "cost": 144.0,
+   "items": 17.432292,
+   "rejected_writes": 0.0,
+   "chain_ok_all": true,
+   "n": 192,
+   "curve_primary": [
+    0.067627,
+    0.077799,
+    0.078857,
+    0.076742,
+    0.07959,
+    0.076497
+   ]
+  },
+  "PART128": {
+   "primary": 0.203613,
+   "depth3": 0.162435,
+   "transfer": 0.183757,
+   "cumulative_primary": 0.073975,
+   "regressions": 0.692708,
+   "cost": 144.0,
+   "items": 33.223958,
+   "rejected_writes": 0.0,
+   "chain_ok_all": true,
+   "n": 192,
+   "curve_primary": [
+    0.129639,
+    0.197754,
+    0.205729,
+    0.20402,
+    0.211507,
+    0.203613
+   ]
+  },
+  "PARTMIX64": {
+   "primary": 0.185059,
+   "depth3": 0.148763,
+   "transfer": 0.169759,
+   "cumulative_primary": 0.05542,
+   "regressions": 2.088542,
+   "cost": 144.0,
+   "items": 41.755208,
+   "rejected_writes": 0.0,
+   "chain_ok_all": true,
+   "n": 192,
+   "curve_primary": [
+    0.129639,
+    0.171305,
+    0.18278,
+    0.176839,
+    0.19515,
+    0.185059
+   ]
+  },
+  "RANDOM64": {
+   "primary": 0.213298,
+   "depth3": 0.17627,
+   "transfer": 0.186686,
+   "cumulative_primary": 0.083659,
+   "regressions": 1.875,
+   "cost": 144.0,
+   "items": 64.0,
+   "rejected_writes": 0.0,
+   "chain_ok_all": true,
+   "n": 192,
+   "curve_primary": [
+    0.129639,
+    0.228597,
+    0.276937,
+    0.222493,
+    0.224284,
+    0.213298
+   ]
+  }
+ },
+ "hypotheses": [
+  {
+   "id": "H01",
+   "name": "CAPACITY_REPLICATES",
+   "treatment": "GROW",
+   "control": "REC64",
+   "metric": "primary",
+   "direction": ">",
+   "sesoi": 0.05,
+   "gated": true,
+   "statement": "RTR-1's capacity result replicates on fresh salts.",
+   "test": "paired",
+   "margin": null,
+   "status": "CONFIRMED",
+   "stats": {
+    "n": 192,
+    "mean": 0.390137,
+    "sd": 0.116751,
+    "se": 0.008426,
+    "t": 46.302863387949515,
+    "p_one_sided": 4.4283474975542195e-106,
+    "p_two_sided": 0.0,
+    "ci95": [
+     0.373517,
+     0.406756
+    ],
+    "mde80": 0.023605,
+    "t_crit": 1.972462,
+    "p_holm": 3.5426779980433756e-105
+   }
+  },
+  {
+   "id": "H02",
+   "name": "PARTITION_BEATS_RECENCY",
+   "treatment": "PART64",
+   "control": "REC64",
+   "metric": "primary",
+   "direction": ">",
+   "sesoi": 0.05,
+   "gated": true,
+   "statement": "A regime-partitioned 64-item store beats recency eviction at the same cap.",
+   "test": "paired",
+   "margin": null,
+   "status": "INCONCLUSIVE",
+   "stats": {
+    "n": 192,
+    "mean": -0.117757,
+    "sd": 0.092968,
+    "se": 0.006709,
+    "t": -17.551135244850165,
+    "p_one_sided": 1.0,
+    "p_two_sided": 1.0,
+    "ci95": [
+     -0.130991,
+     -0.104523
+    ],
+    "mde80": 0.018797,
+    "t_crit": 1.972462,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "id": "H03",
+   "name": "PARTITION_BEATS_UTILITY",
+   "treatment": "PART64",
+   "control": "UTILITY64",
+   "metric": "primary",
+   "direction": ">",
+   "sesoi": 0.05,
+   "gated": true,
+   "statement": "Reserving a quota per regime beats global greedy coverage at the same cap.",
+   "test": "paired",
+   "margin": null,
+   "status": "INCONCLUSIVE",
+   "stats": {
+    "n": 192,
+    "mean": -0.196452,
+    "sd": 0.099946,
+    "se": 0.007213,
+    "t": -27.235755245520348,
+    "p_one_sided": 1.0,
+    "p_two_sided": 1.0,
+    "ci95": [
+     -0.210679,
+     -0.182224
+    ],
+    "mde80": 0.020208,
+    "t_crit": 1.972462,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "id": "H04",
+   "name": "PARTITION_RECOVERS_GROW",
+   "treatment": "PART64",
+   "control": "GROW",
+   "metric": "primary",
+   "direction": ">",
+   "sesoi": -0.05,
+   "gated": true,
+   "statement": "Regime partitioning at 64 is non-inferior to the unbounded library within 0.05.",
+   "test": "noninferior",
+   "margin": 0.05,
+   "status": "INCONCLUSIVE",
+   "stats": {
+    "n": 192,
+    "mean": -0.507894,
+    "sd": 0.108901,
+    "se": 0.007859,
+    "t": -64.62390384915905,
+    "p_one_sided": 1.0,
+    "p_two_sided": 1.0,
+    "ci95": [
+     -0.523396,
+     -0.492392
+    ],
+    "mde80": 0.022018,
+    "t_crit": 1.972462,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "id": "H05",
+   "name": "PARTITION_CAPACITY_CURVE",
+   "treatment": "PART128",
+   "control": "PART64",
+   "metric": "primary",
+   "direction": ">",
+   "sesoi": 0.05,
+   "gated": true,
+   "statement": "Partitioning improves when the bound is 128.",
+   "test": "paired",
+   "margin": null,
+   "status": "CONFIRMED",
+   "stats": {
+    "n": 192,
+    "mean": 0.127116,
+    "sd": 0.075491,
+    "se": 0.005448,
+    "t": 23.332094567048824,
+    "p_one_sided": 4.081098542342469e-58,
+    "p_two_sided": 0.0,
+    "ci95": [
+     0.11637,
+     0.137862
+    ],
+    "mde80": 0.015263,
+    "t_crit": 1.972462,
+    "p_holm": 2.8567689796397283e-57
+   }
+  },
+  {
+   "id": "H06",
+   "name": "PARTITION_MIX_BEATS_RECENCY",
+   "treatment": "PARTMIX64",
+   "control": "REC64",
+   "metric": "primary",
+   "direction": ">",
+   "sesoi": 0.05,
+   "gated": true,
+   "statement": "A half-quota per regime plus global utility beats recency.",
+   "test": "paired",
+   "margin": null,
+   "status": "INFORMATIVE_NULL",
+   "stats": {
+    "n": 192,
+    "mean": -0.009196,
+    "sd": 0.106085,
+    "se": 0.007656,
+    "t": -1.2011363004568703,
+    "p_one_sided": 0.8844071513366547,
+    "p_two_sided": 1.0,
+    "ci95": [
+     -0.024297,
+     0.005905
+    ],
+    "mde80": 0.021449,
+    "t_crit": 1.972462,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "id": "H07",
+   "name": "PARTITION_BEATS_RANDOM",
+   "treatment": "PART64",
+   "control": "RANDOM64",
+   "metric": "primary",
+   "direction": ">",
+   "sesoi": 0.05,
+   "gated": true,
+   "statement": "Principled partitioning beats a random 64-item sample.",
+   "test": "paired",
+   "margin": null,
+   "status": "INCONCLUSIVE",
+   "stats": {
+    "n": 192,
+    "mean": -0.1368,
+    "sd": 0.093254,
+    "se": 0.00673,
+    "t": -20.32674104165741,
+    "p_one_sided": 1.0,
+    "p_two_sided": 1.0,
+    "ci95": [
+     -0.150075,
+     -0.123525
+    ],
+    "mde80": 0.018855,
+    "t_crit": 1.972462,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "id": "H08",
+   "name": "PARTITION_COMPOUNDS",
+   "treatment": "PART64",
+   "control": "REC64",
+   "metric": "cumulative_primary",
+   "direction": ">",
+   "sesoi": 0.05,
+   "gated": true,
+   "statement": "Partitioning compounds where eviction does not.",
+   "test": "paired",
+   "margin": null,
+   "status": "INCONCLUSIVE",
+   "stats": {
+    "n": 192,
+    "mean": -0.055745,
+    "sd": 0.106846,
+    "se": 0.007711,
+    "t": -7.229423783249635,
+    "p_one_sided": 0.999999999994324,
+    "p_two_sided": 1.0,
+    "ci95": [
+     -0.070955,
+     -0.040536
+    ],
+    "mde80": 0.021603,
+    "t_crit": 1.972462,
+    "p_holm": 1.0
+   }
+  }
+ ],
+ "gates": {
+  "G01_prereg_frozen": "PASS",
+  "G02_salt_commitment": "PASS",
+  "G03_equal_n": "PASS",
+  "G04_power": "PASS",
+  "G05_memory_chains": "PASS",
+  "G06_no_rejected_writes": "PASS",
+  "G07_negative_preserved": "PASS",
+  "G08_tamper": "PENDING",
+  "G09_offline_verify": "PENDING",
+  "G10_public_sync": "PENDING",
+  "G11_zero_model_calls": "PASS"
+ },
+ "verdicts": {
+  "CAPACITY_REPLICATES": "SUPPORTED",
+  "PARTITION_BEATS_EVICTION": "NOT_SUPPORTED",
+  "PARTITION_BEATS_UTILITY": "NOT_SUPPORTED",
+  "PARTITION_RECOVERS_CAPACITY": "NOT_SUPPORTED",
+  "PARTITION_CURVE": "SUPPORTED",
+  "GOVERNED_INTEGRITY": "PASS",
+  "LEVEL_E": "LEVEL_E_NOT_ESTABLISHED"
+ },
+ "worlds_per_salt": 96,
+ "planned_n": 192,
+ "generations": 6,
+ "sesoi": 0.05,
+ "alpha": 0.05,
+ "n_rows": 1536,
+ "generation_experiments": 9216,
+ "sealed_task_evaluations": 1179648,
+ "wall_seconds": 428.22,
+ "model_calls": 0,
+ "api_usd": 0.0,
+ "headline": "RTR-3: partitioning 64 0.076 vs recency 0.194 (H02 -0.118); GROW 0.584; non-inferiority to GROW fails.",
+ "interpretation": "Partitioning is not a substitute for capacity either. At an identical search budget, reserving a regime quota at 64 items reaches 0.076 against recency 0.194, utility 0.273 and the unbounded reference 0.584. The ceiling is set by the number of stored distinct behaviours, not by how the bounded set is chosen.",
+ "limits": [
+  "Constructed permutation substrate; not a customer workload.",
+  "Deterministic mechanisms, not LLM agents; 0 model calls, $0 API.",
+  "One host; two committed salts; 192 paired worlds; no external reviewer, no third-party audit.",
+  "Partitioning composes pairs only; the composed item must cover the union of its parents' development coverage.",
+  "Level E is not established."
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "schema": "cain42.rtr4.freeze.v1",
+ "frozen_at": "2026-12-04T18:01:17Z",
+ "prereg_sha256": "c18d42efaae71cb42dd359e2c36db910e9645e0dcb42ed3467fa7b0cb39df8bf",
+ "salt_commitment": "b1e81ece366c6ed6a2ef37df07ed8dff31c955987b374ddbd9525b922546ce87",
+ "engine_sha256": {
+  "__init__.py": "28ce3351b8ef043f10438fca0bab928002169f3202b9035a82015a72c8988cf9",
+  "engine.py": "1851351f458384f275efc0d1c0a8830037407541ab896810ebf4e4f21233ebf2",
+  "prereg.py": "785a062d85fe3b0fc3b98e5320836300c0ee4bd0d062be19c01f38a429e7bf07",
+  "verify_rtr4_offline.py": "85f7fd8c8aa6109463db06bbc8d329c100c8c655e48d054212f2a50317b5207f"
+ }
+}

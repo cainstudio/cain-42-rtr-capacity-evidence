@@ -1,0 +1,30 @@
+{
+ "falsework_all_real": true,
+ "keystone_all_ok": true,
+ "files": [
+  {
+   "file": "cain/rtr4/__init__.py",
+   "falsework": "REAL",
+   "findings": 0,
+   "keystone_ok": true
+  },
+  {
+   "file": "cain/rtr4/engine.py",
+   "falsework": "REAL",
+   "findings": 0,
+   "keystone_ok": true
+  },
+  {
+   "file": "cain/rtr4/prereg.py",
+   "falsework": "REAL",
+   "findings": 0,
+   "keystone_ok": true
+  },
+  {
+   "file": "cain/rtr4/verify_rtr4_offline.py",
+   "falsework": "REAL",
+   "findings": 0,
+   "keystone_ok": true
+  }
+ ]
+}

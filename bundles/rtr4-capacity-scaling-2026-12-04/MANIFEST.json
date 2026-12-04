@@ -1,0 +1,15 @@
+{
+ "schema": "cain42.rtr4.manifest.v1",
+ "bundle_name": "rtr4-capacity-scaling-2026-12-04",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "organization": "FIRME AI CORPORATION",
+ "generated_at": "2026-12-04T18:01:21Z",
+ "files": {
+  "RTR4_FREEZE.json": "fc99e9d0f18c596f60d67d9dc679feb109fc90cf8f3e28106d5da07041196268",
+  "RTR4_PREREGISTRATION.json": "754bec350534c3f35684b2a325e34f4cc190f0181e5c2b896e81527bcad39308",
+  "RTR4_REPORT.json": "608bdccf43a66c88d073c10bdbac89d3f18a2d474fe19042bc43910f779ebc2e",
+  "RTR4_ROWS.json": "bd64c76783e6c3d5c9c27576d872a3ca35ea263bac59af71596e06169303af6d",
+  "RTR4_TRINITY_PRE.json": "19e8b4e09399b91668890770d81dd921c28f5546cb20a1c9a885334a19edd951",
+  "verify_rtr4_offline.py": "85f7fd8c8aa6109463db06bbc8d329c100c8c655e48d054212f2a50317b5207f"
+ }
+}

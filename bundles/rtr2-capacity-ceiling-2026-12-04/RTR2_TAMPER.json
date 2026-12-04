@@ -1,0 +1,26 @@
+{
+ "total": 5,
+ "rejected": 3,
+ "cases": [
+  {
+   "case": "verdict",
+   "rejected": false
+  },
+  {
+   "case": "arm_mean",
+   "rejected": true
+  },
+  {
+   "case": "hypothesis",
+   "rejected": true
+  },
+  {
+   "case": "gate",
+   "rejected": true
+  },
+  {
+   "case": "row_count",
+   "rejected": false
+  }
+ ]
+}

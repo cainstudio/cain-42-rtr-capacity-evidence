@@ -1,0 +1,41 @@
+{
+ "schema": "cain42.evidence.repo.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "bundles": [
+  {
+   "bundle": "rtr1-retention-rsi-2026-12-04",
+   "seal": "OMEGA-000001918",
+   "verdict": "ALLOWED",
+   "merkle_root": "c6e345c8a5d8ac7b0cd62a8c4c928aeca7418c20d0555befaa29ab2252095e8c",
+   "url": "https://clawx.click/evidence/rtr1-retention-rsi-2026-12-04/"
+  },
+  {
+   "bundle": "rtr2-capacity-ceiling-2026-12-04",
+   "seal": "OMEGA-000001921",
+   "verdict": "ALLOWED",
+   "merkle_root": "d09ea8bdb33c1e66e7fef890deb596f6b3740d8940bb99b326155147b11e8c5e",
+   "url": "https://clawx.click/evidence/rtr2-capacity-ceiling-2026-12-04/"
+  },
+  {
+   "bundle": "rtr2-distillation-2026-12-04",
+   "seal": "OMEGA-000001957",
+   "verdict": "ALLOWED",
+   "merkle_root": "d097bccbbee6b8638642b92c56bdc9cf2ec027cd81affa48231f7da655c2fe15",
+   "url": "https://clawx.click/evidence/rtr2-distillation-2026-12-04/"
+  },
+  {
+   "bundle": "rtr3-partitioning-2026-12-04",
+   "seal": "OMEGA-000001961",
+   "verdict": "ALLOWED",
+   "merkle_root": "65687d77052b6a20c2faf6ea77486bdf90fe0edb4fc006db4f017f51beb0e815",
+   "url": "https://clawx.click/evidence/rtr3-partitioning-2026-12-04/"
+  },
+  {
+   "bundle": "rtr4-capacity-scaling-2026-12-04",
+   "seal": "OMEGA-000001968",
+   "verdict": "ALLOWED",
+   "merkle_root": "d507f4e3baae22fd56a56635f4e559cebe0e2f940d44fe7a0b08dd273e24bf1f",
+   "url": "https://clawx.click/evidence/rtr4-capacity-scaling-2026-12-04/"
+  }
+ ]
+}

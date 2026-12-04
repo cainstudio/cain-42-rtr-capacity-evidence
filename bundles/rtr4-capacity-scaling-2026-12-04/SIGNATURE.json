@@ -1,0 +1,10 @@
+{
+ "schema": "cain42.signature.v1",
+ "algorithm": "ed25519",
+ "bundle_name": "rtr4-capacity-scaling-2026-12-04",
+ "merkle_root": "d507f4e3baae22fd56a56635f4e559cebe0e2f940d44fe7a0b08dd273e24bf1f",
+ "manifest_sha256": "4421fee13f867e4e5dcd9476a4df14cdf377a62f87bfb594db2c794d2d4cc2e8",
+ "public_key": "daad530e5fc381ff13883d9f48b1a584d39562e19b90dcbc08df2a3d2ce27a9b",
+ "signature": "e5e219cf424c31c82d128fc0dff3ab04131c748a3d2ae74b7b6f2f293bcab00a51256635921462227824fd45d9c385c90e6be04af10ee2f526be30a5a6cf9b01",
+ "signed_at": "2026-12-04T18:01:21Z"
+}

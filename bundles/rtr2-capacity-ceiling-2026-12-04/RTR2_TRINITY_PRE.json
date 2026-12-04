@@ -1,0 +1,35 @@
+{
+ "falsework_all_real": true,
+ "keystone_all_ok": true,
+ "probe_not_vacuous": true,
+ "files": [
+  {
+   "file": "cain/rtr2/__init__.py",
+   "falsework": "REAL",
+   "findings": 0,
+   "keystone_ok": true,
+   "violations": []
+  },
+  {
+   "file": "cain/rtr2/engine.py",
+   "falsework": "REAL",
+   "findings": 0,
+   "keystone_ok": true,
+   "violations": []
+  },
+  {
+   "file": "cain/rtr2/prereg.py",
+   "falsework": "REAL",
+   "findings": 0,
+   "keystone_ok": true,
+   "violations": []
+  },
+  {
+   "file": "cain/rtr2/verify_rtr2_offline.py",
+   "falsework": "REAL",
+   "findings": 0,
+   "keystone_ok": true,
+   "violations": []
+  }
+ ]
+}
